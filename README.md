@@ -78,6 +78,7 @@ Model Context Protocol servers that expose cloud cost data and actions to AI ass
 - [ZopDev MCP](https://zop.dev/learn/mcp-server) `vendor` - Cloud cost and infrastructure governance across AWS, Azure, GCP, Databricks and Snowflake; 263 tools (155 read, 108 write) over a hosted remote MCP endpoint, read-only by default with optional scoped writes.
 - [towardsthecloud/cloudburn](https://github.com/towardsthecloud/cloudburn) `vendor` - MCP server for read-only AWS cost checks in Terraform, CloudFormation, and live accounts, with a CLI and a Claude Code/Codex plugin.
 - [markatdataandbeyond/dbu-waste-finder](https://github.com/markatdataandbeyond/dbu-waste-finder) `vendor` - Read-only Databricks DBU cost and waste checks from system tables (idle SQL warehouses, long auto-stop, jobs on all-purpose, Delta OPTIMIZE/VACUUM needs). Proposes Asset Bundle diffs and SQL; never applies them. MIT-licensed notebook and stdio MCP server.
+- [xgbtxy/cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp) `vendor` - MIT-licensed Cloudflare Workers Streamable HTTP MCP server (`https://cf-x402-mcp.yan8925298.workers.dev/mcp`) exposing `llm_cost_router` (official LLM API cost comparison across 12 providers, 80/20 hybrid routing savings, and free-tier matching); self-hostable or pay-per-call ($0.01 Base USDC via x402, free `?sample=true` preview). For platform teams and autonomous agents optimizing LLM spend.
 
 ### AI cost agents & assistants
 
@@ -206,6 +207,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [alvaroluceroo/llm-api-pricing-dataset](https://github.com/alvaroluceroo/llm-api-pricing-dataset) - LLM API prices per 1M tokens as each maker publishes them, with the source page and verification date on every row and a dated log of price changes, in JSON and CSV. For estimating and tracking LLM API spend.
 - [SOMA LLM API Cost Calculator](https://somaai.earth/ai-footprint/llm-api-cost-calculator) `vendor` - Free calculator that compares models' list-price cost for a given token mix, with caching and batch discounts and CO2e shown next to cost.
 - [TokenMargin.dev](https://tokenmargin.dev) `vendor` - LLM API cost simulator: per-token prices for 470+ models across 230+ inference providers, prompt-cache and agent-loop cost estimates, and a SaaS seat-margin stress test, plus a no-auth Streamable HTTP MCP server for pricing lookups. Free tools, paid audit pack.
+- [xgbtxy/tokenradar](https://github.com/xgbtxy/tokenradar) - MIT-licensed, zero-backend browser calculator (`https://xgbtxy.github.io/tokenradar/`) and Python CLI comparing official list pricing across 12 LLM API providers with prompt-cache, batch, and off-peak discounts, 80/20 hybrid routing savings, and shareable workload URL parameters. For engineering and FinOps teams forecasting LLM API bills.
 
 ### GreenOps & sustainability
 
