@@ -95,6 +95,7 @@ Agents and copilots that analyze and act on cloud cost. Includes the commercial 
 - [Cavelight for AWS](https://cavelight.larsdev.com) `vendor` - Read-only AWS cost analysis by an AI agent (Claude on Amazon Bedrock) running on a deterministic rules engine: builds a cost ledger reconciled to the bill, ranks findings by risk and effort, and writes a remediation plan with CLI steps. Free scan, then paid documents billed through AWS Marketplace. For AWS account owners and platform teams.
 - [MrigankJaiswal-hub/finops-Agent](https://github.com/MrigankJaiswal-hub/finops-Agent) - Open-source FinOps agent on AWS Bedrock with analyze, recommend, and execute steps.
 - [danjamk/slack-aws-cost-guardian](https://github.com/danjamk/slack-aws-cost-guardian) - AI-driven AWS cost monitoring and anomaly alerts in Slack.
+- [Caprock Teams](https://caprock.dev/teams/?ref=finops) `vendor` - Server a company runs in its own network that records what each developer's coding agents did and what they cost per pull request; for engineering and platform teams. Free for 30 days with the team.
 
 ### Assistant skills & plugins
 
