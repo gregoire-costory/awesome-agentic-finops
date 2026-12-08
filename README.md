@@ -208,7 +208,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [alvaroluceroo/llm-api-pricing-dataset](https://github.com/alvaroluceroo/llm-api-pricing-dataset) - LLM API prices per 1M tokens as each maker publishes them, with the source page and verification date on every row and a dated log of price changes, in JSON and CSV. For estimating and tracking LLM API spend.
 - [SOMA LLM API Cost Calculator](https://somaai.earth/ai-footprint/llm-api-cost-calculator) `vendor` - Free calculator that compares models' list-price cost for a given token mix, with caching and batch discounts and CO2e shown next to cost.
 - [TokenMargin.dev](https://tokenmargin.dev) `vendor` - LLM API cost simulator: per-token prices for 470+ models across 230+ inference providers, prompt-cache and agent-loop cost estimates, and a SaaS seat-margin stress test, plus a no-auth Streamable HTTP MCP server for pricing lookups. Free tools, paid audit pack.
-- [ByteCosts](https://bytecosts.com) `vendor` - Free, no-login calculators and pricing index for AI workload cost: LLM token prices for 8,600+ models, cloud GPU rental rates, and self-host vs API break-even, each price linked to its source, with free JSON/CSV downloads.
+- [ByteCosts](https://bytecosts.com) `vendor` - Free, no-login calculators and pricing index for AI workload cost: LLM token prices for 8,600+ models, cloud GPU rental rates, and self-host vs API break-even, each price linked to its source.
 
 ### GreenOps & sustainability
 
