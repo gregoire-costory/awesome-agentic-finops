@@ -161,6 +161,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [galaxy-future/costpilot](https://github.com/galaxy-future/costpilot) - Multi-cloud cost management platform.
 - [electrolux-oss/infrawallet](https://github.com/electrolux-oss/infrawallet) - Backstage plugin for cloud cost control.
 - [ssp-data/cloud-cost-analyzer](https://github.com/ssp-data/cloud-cost-analyzer) - Open framework for multi-cloud cost visibility.
+- [pjrpjr/rulegen](https://github.com/pjrpjr/rulegen) - Apache 2.0 CLI (`uvx`) and zero-Mathlib Lean 4 verifier that compiles official AWS/GCP/Azure egress and LLM token/cache/batch pricing rules into machine-checked multi-step cost optimization certificates.
 
 ### AWS
 
