@@ -229,6 +229,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [ravsau/aws-cloud-cost-management](https://github.com/ravsau/aws-cloud-cost-management) - AWS cost optimization notes and a video playlist.
 - [vantage-sh/handbook.vantage.sh](https://github.com/vantage-sh/handbook.vantage.sh) - The Cloud Cost Handbook, plain-English guides to cloud pricing.
 - [ahmadalibagheri/finops-tutorial](https://github.com/ahmadalibagheri/finops-tutorial) - A FinOps tutorial series.
+- [Cost per successful resolution: the metric that decides if an AI agent ships](https://pastagi.com/engineering/cost-per-successful-resolution-ai-agent/) - PastAGI engineering guide modeling AI agent deployments on cost per successful resolution, with failed attempts counted in the numerator, priced against a human baseline to derive a go/no-go ceiling; for teams deciding whether an agent workflow is worth shipping.
 
 ### Related lists
 
