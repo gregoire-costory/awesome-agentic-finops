@@ -51,7 +51,6 @@ Vendor tools and the most active open-source MCP servers, side by side. "Acts" m
 | [CloudZero](https://www.cloudzero.com) `vendor` | Assistant + MCP | Multi (cloud + SaaS) | Commercial | Hosted | Chat | Yes | "Ask Advisor"; strong unit-cost / cost-per-customer focus. |
 | [AWS FinOps Agent](https://aws.amazon.com/blogs/aws-cloud-financial-management/aws-finops-agent-is-now-public-preview/) `vendor` | Agent | AWS only | Free in preview (usage cap) | AWS console (us-east-1) | Yes (reports, Jira tickets) | Partial (context files) | Public preview June 2026. Root-causes anomalies via CloudTrail; no MCP; multi-account via management account. |
 | [Solvicus](https://solvicus.com) `vendor` | MCP | GCP public pricing only; no billing access | Commercial (free tier) | Hosted, OAuth or API key | No (recommends; you purchase in GCP) | No | Sizes GCP CUD commitments from forward demand (contracts, renewals, pipeline) rather than usage history. |
-| [77eggs](https://77eggs.com/agents) `vendor` | MCP + Workbench | Multi (cloud, AI APIs, DBs, SaaS; 53 MIT packs + actuals) | Commercial (free tier, Pro $29/mo); pricing packs MIT | Hosted, OAuth or PAT (+ WebMCP) | Yes (model diffs, baselines, reports, Vantage budget export) | Yes | Pre-launch cost and pricing modeling with 40-digit decimal math, 1¢ reverse price solver, and Monte Carlo. |
 | [aws-cost-explorer-mcp-server](https://github.com/aarora79/aws-cost-explorer-mcp-server) | MCP | AWS | OSS (MIT) | Self-host | Read | No | Cost Explorer plus Bedrock invocation logs. |
 | [aws-finops-mcp-server](https://github.com/ravikiranvm/aws-finops-mcp-server) | MCP | AWS | OSS (MIT) | Self-host | Read + audit | No | Cost analysis, waste audit, budgets across CLI profiles. |
 | [AzurePricingMCP](https://github.com/msftnadavbh/AzurePricingMCP) | MCP | Azure | OSS (MIT) | Self-host | Read | No | Retail pricing, Spot and savings analysis, orphaned-resource detection. |
@@ -81,7 +80,7 @@ Model Context Protocol servers that expose cloud cost data and actions to AI ass
 - [towardsthecloud/cloudburn](https://github.com/towardsthecloud/cloudburn) `vendor` - MCP server for read-only AWS cost checks in Terraform, CloudFormation, and live accounts, with a CLI and a Claude Code/Codex plugin.
 - [markatdataandbeyond/dbu-waste-finder](https://github.com/markatdataandbeyond/dbu-waste-finder) `vendor` - Read-only Databricks DBU cost and waste checks from system tables (idle SQL warehouses, long auto-stop, jobs on all-purpose, Delta OPTIMIZE/VACUUM needs). Proposes Asset Bundle diffs and SQL; never applies them. MIT-licensed notebook and stdio MCP server.
 - [Compare Cloud Costs MCP Server](https://comparecloudcosts.com/mcp) `vendor` - MCP server for cross-provider cloud pricing: compare prices, search AI models, estimate workload architecture costs, and check datacenter compliance across 33 cloud providers.
-- [77eggs](https://77eggs.com/agents) `vendor` - Hosted Streamable HTTP FinOps and pricing MCP server (OAuth 2.1 or PAT, plus WebMCP) for pre-launch cloud, AI, and SaaS cost modeling over version-pinned MIT pricing packs, with 40-digit unit-checked decimal math, 1¢ reverse price solving, Tornado sensitivity, Monte Carlo risk, and Plan-vs-Actuals. Free tier available; for founders, engineering leads, and FinOps teams.
+- [77eggs](https://77eggs.com/agents) `vendor` - Hosted Streamable HTTP MCP server (OAuth 2.1 or personal access token) for modeling cloud, AI and SaaS costs and pricing before launch, computed over open pricing packs. Free tier. For founders and engineering leads.
 
 ### AI cost agents & assistants
 
@@ -117,7 +116,7 @@ Skills and plugins that turn an AI coding assistant into a cost operator.
 - [OptimNow/finops-mcp-resources](https://github.com/OptimNow/finops-mcp-resources) - Curated MCP servers and resources for cloud FinOps practitioners.
 - [Cletrics/finops-agents](https://github.com/Cletrics/finops-agents) - Collection of FinOps specialist agents for assistants.
 - [ccarter01011/traxagent-claude-plugin](https://github.com/ccarter01011/traxagent-claude-plugin) `vendor` - Claude Code plugin and remote MCP server (also works in ChatGPT, Cursor and VS Code) for AI spend: the Anthropic, OpenAI and Gemini APIs, Claude Code, Codex and Cursor by team, person, model and API key, with ranked cost fixes. Read-only, OAuth sign-in. For engineering and finance teams tracking LLM spend.
-- [77eggsdotcom/pricing-packs (skills)](https://github.com/77eggsdotcom/pricing-packs/tree/main/skills) `vendor` - Plain-Markdown MIT agent skills for Claude Code, Cursor, and Codex (`repo-to-economics`, `author-pricing-pack`, and `77eggs-plus-vantage-finops`) that inspect local repo manifests without uploading source code and reconcile Vantage actuals.
+- [77eggsdotcom/pricing-packs (skills)](https://github.com/77eggsdotcom/pricing-packs/tree/main/skills) `vendor` - MIT agent skills for Claude Code, Cursor and Codex that estimate a repo's cost economics from its manifests and author pricing packs.
 
 ### Evals & benchmarks
 
@@ -213,7 +212,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [SOMA LLM API Cost Calculator](https://somaai.earth/ai-footprint/llm-api-cost-calculator) `vendor` - Free calculator that compares models' list-price cost for a given token mix, with caching and batch discounts and CO2e shown next to cost.
 - [TokenMargin.dev](https://tokenmargin.dev) `vendor` - LLM API cost simulator: per-token prices for 470+ models across 230+ inference providers, prompt-cache and agent-loop cost estimates, and a SaaS seat-margin stress test, plus a no-auth Streamable HTTP MCP server for pricing lookups. Free tools, paid audit pack.
 - [ByteCosts](https://bytecosts.com) `vendor` - Free, no-login calculators and pricing index for AI workload cost: LLM token prices for 8,600+ models, cloud GPU rental rates, and self-host vs API break-even, each price linked to its source.
-- [77eggsdotcom/pricing-packs](https://github.com/77eggsdotcom/pricing-packs) `vendor` - MIT-licensed declarative vendor pricing packs across 53 cloud, AI API, database, auth, email, payment, and app-store providers with 40-digit decimal conformance fixtures, a zero-dependency Node CLI/SDK (`@77eggs/pricing-packs`), and no-login browser calculators at [77eggs.com/calculators](https://77eggs.com/calculators).
+- [77eggsdotcom/pricing-packs](https://github.com/77eggsdotcom/pricing-packs) `vendor` - MIT-licensed declarative pricing packs for cloud, AI API, database and SaaS providers, with a Node CLI/SDK and browser calculators.
 
 ### GreenOps & sustainability
 
@@ -233,7 +232,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [ravsau/aws-cloud-cost-management](https://github.com/ravsau/aws-cloud-cost-management) - AWS cost optimization notes and a video playlist.
 - [vantage-sh/handbook.vantage.sh](https://github.com/vantage-sh/handbook.vantage.sh) - The Cloud Cost Handbook, plain-English guides to cloud pricing.
 - [ahmadalibagheri/finops-tutorial](https://github.com/ahmadalibagheri/finops-tutorial) - A FinOps tutorial series.
-- [Cost per successful resolution: the metric that decides if an AI agent ships](https://pastagi.com/engineering/cost-per-successful-resolution-ai-agent/) - PastAGI engineering guide modeling AI agent deployments on cost per successful resolution, with failed attempts counted in the numerator, priced against a human baseline to derive a go/no-go ceiling; for teams deciding whether an agent workflow is worth shipping.
+- [Cost per successful resolution for AI agents](https://pastagi.com/engineering/cost-per-successful-resolution-ai-agent/) - PastAGI guide to measuring AI agent cost per successful resolution, counting failed attempts, and comparing it to a human baseline.
 
 ### Related lists
 
