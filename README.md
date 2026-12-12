@@ -116,6 +116,7 @@ Skills and plugins that turn an AI coding assistant into a cost operator.
 - [OptimNow/finops-mcp-resources](https://github.com/OptimNow/finops-mcp-resources) - Curated MCP servers and resources for cloud FinOps practitioners.
 - [Cletrics/finops-agents](https://github.com/Cletrics/finops-agents) - Collection of FinOps specialist agents for assistants.
 - [ccarter01011/traxagent-claude-plugin](https://github.com/ccarter01011/traxagent-claude-plugin) `vendor` - Claude Code plugin and remote MCP server (also works in ChatGPT, Cursor and VS Code) for AI spend: the Anthropic, OpenAI and Gemini APIs, Claude Code, Codex and Cursor by team, person, model and API key, with ranked cost fixes. Read-only, OAuth sign-in. For engineering and finance teams tracking LLM spend.
+- [admin-aicapitalist/claude-code-vernier](https://github.com/admin-aicapitalist/claude-code-vernier) `vendor` - Claude Code plugin that forecasts a subagent's cost before it starts and asks first when the run would push the five-hour or weekly plan window past a set share, or a session past a USD cap on API keys; also a status line with plan usage and per-agent spend from local transcripts. For Claude Code users on plans or API keys.
 - [77eggsdotcom/pricing-packs (skills)](https://github.com/77eggsdotcom/pricing-packs/tree/main/skills) `vendor` - MIT agent skills for Claude Code, Cursor and Codex that estimate a repo's cost economics from its manifests and author pricing packs.
 
 ### Evals & benchmarks
