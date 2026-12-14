@@ -216,6 +216,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [TokenMargin.dev](https://tokenmargin.dev) `vendor` - LLM API cost simulator: per-token prices for 470+ models across 230+ inference providers, prompt-cache and agent-loop cost estimates, and a SaaS seat-margin stress test, plus a no-auth Streamable HTTP MCP server for pricing lookups. Free tools, paid audit pack.
 - [ByteCosts](https://bytecosts.com) `vendor` - Free, no-login calculators and pricing index for AI workload cost: LLM token prices for 8,600+ models, cloud GPU rental rates, and self-host vs API break-even, each price linked to its source.
 - [77eggsdotcom/pricing-packs](https://github.com/77eggsdotcom/pricing-packs) `vendor` - MIT-licensed declarative pricing packs for cloud, AI API, database and SaaS providers, with a Node CLI/SDK and browser calculators.
+- [MeetNewAI LLM API Cost Calculator](https://meetnewai.com/models/api-cost-calculator) `vendor` - Compares 30-day API costs across models for a given input, output and cached-token mix, with a Markdown table for budget reviews.
 
 ### GreenOps & sustainability
 
