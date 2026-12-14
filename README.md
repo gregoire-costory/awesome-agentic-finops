@@ -99,7 +99,6 @@ Agents and copilots that analyze and act on cloud cost. Includes the commercial 
 - [MrigankJaiswal-hub/finops-Agent](https://github.com/MrigankJaiswal-hub/finops-Agent) - Open-source FinOps agent on AWS Bedrock with analyze, recommend, and execute steps.
 - [danjamk/slack-aws-cost-guardian](https://github.com/danjamk/slack-aws-cost-guardian) - AI-driven AWS cost monitoring and anomaly alerts in Slack.
 - [Caprock Teams](https://caprock.dev/teams/?ref=finops) `vendor` - Server a company runs in its own network that records what each developer's coding agents did and what they cost per pull request; for engineering and platform teams. Free for 30 days with the team.
-- [xudukongju/actburn](https://github.com/xudukongju/actburn) - MIT-licensed, zero-backend CLI and GitHub Action that audits GitHub Actions spend: attributes minutes to macOS/Windows runner multipliers, `actions/cache` misses, `fail-fast: false` matrix waste, and superseded AI-agent/bot PR runs. For engineering teams watching CI minute budgets.
 
 ### Assistant skills & plugins
 
@@ -166,7 +165,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [galaxy-future/costpilot](https://github.com/galaxy-future/costpilot) - Multi-cloud cost management platform.
 - [electrolux-oss/infrawallet](https://github.com/electrolux-oss/infrawallet) - Backstage plugin for cloud cost control.
 - [ssp-data/cloud-cost-analyzer](https://github.com/ssp-data/cloud-cost-analyzer) - Open framework for multi-cloud cost visibility.
-- [ishboogoo/tokentank](https://github.com/ishboogoo/tokentank) - Windows desktop widget that reads AI API spend and credit balances from Anthropic, OpenAI, xAI, OpenRouter and other providers' billing APIs, with budgets, spend-spike alerts and credit-expiry warnings; for developers paying for AI APIs.
+- [xudukongju/actburn](https://github.com/xudukongju/actburn) - MIT-licensed, zero-backend CLI and GitHub Action that audits GitHub Actions spend: attributes minutes to macOS/Windows runner multipliers, `actions/cache` misses, `fail-fast: false` matrix waste, and superseded AI-agent/bot PR runs. For engineering teams watching CI minute budgets.
 
 ### AWS
 
@@ -208,6 +207,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [bytebase/dbcost](https://github.com/bytebase/dbcost) - Cloud database pricing comparison.
 - [TUM-DIS/cloudspecs](https://github.com/TUM-DIS/cloudspecs) - Browser explorer for EC2 instances powered by DuckDB-WASM.
 - [AI Spend Doctor](https://aispenddoctor.com) `vendor` - Browser check of Claude and OpenAI API usage or cost CSV exports: daily spend spikes, prompt cache and batch share, and what older Claude model spend would cost at current list prices. Runs locally, the file is not uploaded. For teams reviewing their AI API bill.
+- [ishboogoo/tokentank](https://github.com/ishboogoo/tokentank) - Windows desktop widget that reads AI API spend and credit balances from Anthropic, OpenAI, xAI, OpenRouter and other providers' billing APIs, with budgets, spend-spike alerts and credit-expiry warnings; for developers paying for AI APIs.
 - [Basileion/vpsledger](https://github.com/Basileion/vpsledger) - VPS true-cost calculator and open JSON dataset comparing list price plus IPv4, backups and egress across providers.
 - [computecomparison.com](https://computecomparison.com/) - GPU cloud and LLM API price comparison with a free public pricing API.
 - [CIOQuest LLM Cost Calculator](https://cioquest.com/llm-cost-calculator) `vendor` - Free calculator: monthly LLM API cost from requests per day, tokens, cache share and retry share, using dated provider list prices.
