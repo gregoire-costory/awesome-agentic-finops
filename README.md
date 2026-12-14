@@ -166,6 +166,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [galaxy-future/costpilot](https://github.com/galaxy-future/costpilot) - Multi-cloud cost management platform.
 - [electrolux-oss/infrawallet](https://github.com/electrolux-oss/infrawallet) - Backstage plugin for cloud cost control.
 - [ssp-data/cloud-cost-analyzer](https://github.com/ssp-data/cloud-cost-analyzer) - Open framework for multi-cloud cost visibility.
+- [ishboogoo/tokentank](https://github.com/ishboogoo/tokentank) - Windows desktop widget that reads AI API spend and credit balances from Anthropic, OpenAI, xAI, OpenRouter and other providers' billing APIs, with budgets, spend-spike alerts and credit-expiry warnings; for developers paying for AI APIs.
 
 ### AWS
 
