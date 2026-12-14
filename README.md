@@ -192,6 +192,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [thgossler/AzSaveMoney](https://github.com/thgossler/AzSaveMoney) - Flags unused Azure resources for cleanup via tagging.
 - [rowilson/azure-cost-management-pbit](https://github.com/rowilson/azure-cost-management-pbit) - Power BI template for Azure Cost Management.
 - [microsoft/finops-toolkit](https://github.com/microsoft/finops-toolkit) - Microsoft tooling and FOCUS exports for Azure FinOps.
+- [bgwinanature/azure-bill-check](https://github.com/bgwinanature/azure-bill-check) `vendor` - Python CLI for Azure teams to compare daily usage charges in local FOCUS exports before and after a change. Flags missing dates.
 
 ### GCP & other clouds
 
