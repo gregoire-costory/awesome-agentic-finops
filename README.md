@@ -117,6 +117,7 @@ Skills and plugins that turn an AI coding assistant into a cost operator.
 - [Cletrics/finops-agents](https://github.com/Cletrics/finops-agents) - Collection of FinOps specialist agents for assistants.
 - [ccarter01011/traxagent-claude-plugin](https://github.com/ccarter01011/traxagent-claude-plugin) `vendor` - Claude Code plugin and remote MCP server (also works in ChatGPT, Cursor and VS Code) for AI spend: the Anthropic, OpenAI and Gemini APIs, Claude Code, Codex and Cursor by team, person, model and API key, with ranked cost fixes. Read-only, OAuth sign-in. For engineering and finance teams tracking LLM spend.
 - [77eggsdotcom/pricing-packs (skills)](https://github.com/77eggsdotcom/pricing-packs/tree/main/skills) `vendor` - MIT agent skills for Claude Code, Cursor and Codex that estimate a repo's cost economics from its manifests and author pricing packs.
+- [FlicLabs/creditable-mcp (Stack Credits)](https://github.com/FlicLabs/creditable-mcp/tree/main/plugins/stack-credits) - Copilot skill and offline CLI that match npm and Python dependencies to startup credit programs. Groups SDKs by provider and lists billing checks before a team counts potential savings.
 
 ### Evals & benchmarks
 
