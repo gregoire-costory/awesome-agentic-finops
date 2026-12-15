@@ -221,7 +221,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 
 - [omrdev1/greenops-cli](https://github.com/omrdev1/greenops-cli) - Carbon-footprint linting for CI/CD pipelines.
 - [vinayalodha/greenbot](https://github.com/vinayalodha/greenbot) - AWS cost optimization tool.
-- [SOMA AI Emission Factors (SAEF)](https://doi.org/10.5281/zenodo.20443585) - Open dataset of per-request energy, CO2e and water factors for AI inference by model class and cloud region, with a PyPI package and an MCP server, for teams adding carbon to AI cost reporting.
+- [SOMA AI Emission Factors (SAEF)](https://doi.org/10.5281/zenodo.20443585) `vendor` - Estimated per-token energy, CO2e and water factors for AI inference by model class and cloud region, with a Python package and an MCP server, for teams adding carbon to AI cost reporting. Non-commercial data licence from v3.3.0 (up to v3.2.0 CC BY 4.0); each release becomes CC BY 4.0 six months after publication.
 
 ### Standards & foundations
 
