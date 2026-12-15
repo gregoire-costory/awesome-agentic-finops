@@ -81,6 +81,7 @@ Model Context Protocol servers that expose cloud cost data and actions to AI ass
 - [markatdataandbeyond/dbu-waste-finder](https://github.com/markatdataandbeyond/dbu-waste-finder) `vendor` - Read-only Databricks DBU cost and waste checks from system tables (idle SQL warehouses, long auto-stop, jobs on all-purpose, Delta OPTIMIZE/VACUUM needs). Proposes Asset Bundle diffs and SQL; never applies them. MIT-licensed notebook and stdio MCP server.
 - [Compare Cloud Costs MCP Server](https://comparecloudcosts.com/mcp) `vendor` - MCP server for cross-provider cloud pricing: compare prices, search AI models, estimate workload architecture costs, and check datacenter compliance across 33 cloud providers.
 - [77eggs](https://77eggs.com/agents) `vendor` - Hosted Streamable HTTP MCP server (OAuth 2.1 or personal access token) for modeling cloud, AI and SaaS costs and pricing before launch, computed over open pricing packs. Free tier. For founders and engineering leads.
+- [QuorumProof MCP Server](https://quorumproof.com/docs/) - Free, no-signup read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, `com.quorumproof/quorumproof-mcp`) providing deterministic AWS RDS (MySQL 8.0, PostgreSQL 14) and SQL Server 2016/2017 Extended Support surcharge calculators, 2026-2027 database EOL lookups, and invoice rounding tie-outs.
 
 ### AI cost agents & assistants
 
