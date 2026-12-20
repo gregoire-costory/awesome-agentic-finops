@@ -100,6 +100,7 @@ Agents and copilots that analyze and act on cloud cost. Includes the commercial 
 - [MrigankJaiswal-hub/finops-Agent](https://github.com/MrigankJaiswal-hub/finops-Agent) - Open-source FinOps agent on AWS Bedrock with analyze, recommend, and execute steps.
 - [danjamk/slack-aws-cost-guardian](https://github.com/danjamk/slack-aws-cost-guardian) - AI-driven AWS cost monitoring and anomaly alerts in Slack.
 - [Caprock Teams](https://caprock.dev/teams/?ref=finops) `vendor` - Server a company runs in its own network that records what each developer's coding agents did and what they cost per pull request; for engineering and platform teams. Free for 30 days with the team.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Assistant skills & plugins
 
