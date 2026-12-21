@@ -221,6 +221,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [77eggsdotcom/pricing-packs](https://github.com/77eggsdotcom/pricing-packs) `vendor` - MIT-licensed declarative pricing packs for cloud, AI API, database and SaaS providers, with a Node CLI/SDK and browser calculators.
 - [MeetNewAI LLM API Cost Calculator](https://meetnewai.com/models/api-cost-calculator) `vendor` - Compares 30-day API costs across models for a given input, output and cached-token mix, with a Markdown table for budget reviews.
 - [Straitly LLM Price Index](https://straitly.ai/llm-inference-cost-statistics) `vendor` - Monthly snapshot of LLM API list prices across providers, with a downloadable CSV ([November 2026 report](https://straitly.ai/reports/llm-prices-2026-11)). Prices sourced from each maker's public pricing page, with the source URL and check date on every row. For teams tracking inference cost over time.
+- [LLM Cost](https://llmcost.tech) - Free LLM API price calculator and comparison, no sign-up: 107 models from 12 providers, each price linked to the provider's official pricing page. Prices are also published as an open JSON dataset ([prices.json](https://llmcost.tech/prices.json), CC BY 4.0).
 
 ### GreenOps & sustainability
 
