@@ -82,6 +82,7 @@ Model Context Protocol servers that expose cloud cost data and actions to AI ass
 - [Compare Cloud Costs MCP Server](https://comparecloudcosts.com/mcp) `vendor` - MCP server for cross-provider cloud pricing: compare prices, search AI models, estimate workload architecture costs, and check datacenter compliance across 33 cloud providers.
 - [77eggs](https://77eggs.com/agents) `vendor` - Hosted Streamable HTTP MCP server (OAuth 2.1 or personal access token) for modeling cloud, AI and SaaS costs and pricing before launch, computed over open pricing packs. Free tier. For founders and engineering leads.
 - [QuorumProof MCP Server](https://quorumproof.com/docs/) - Free, no-signup read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, `com.quorumproof/quorumproof-mcp`) providing deterministic AWS RDS (MySQL 8.0, PostgreSQL 14) and SQL Server 2016/2017 Extended Support surcharge calculators, 2026-2027 database EOL lookups, and invoice rounding tie-outs.
+- [CloudCut](https://cloudcut.mayleaf.dev) `vendor` - Hosted Streamable HTTP MCP server (`dev.mayleaf/cloudcut`) and browser auditor for AWS, GCP, and Vercel egress, Graviton, and R2 savings, with an open-source CLI (`mayleaf/cloudcut`).
 
 ### AI cost agents & assistants
 
@@ -221,6 +222,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [77eggsdotcom/pricing-packs](https://github.com/77eggsdotcom/pricing-packs) `vendor` - MIT-licensed declarative pricing packs for cloud, AI API, database and SaaS providers, with a Node CLI/SDK and browser calculators.
 - [MeetNewAI LLM API Cost Calculator](https://meetnewai.com/models/api-cost-calculator) `vendor` - Compares 30-day API costs across models for a given input, output and cached-token mix, with a Markdown table for budget reviews.
 - [Straitly LLM Price Index](https://straitly.ai/llm-inference-cost-statistics) `vendor` - Monthly snapshot of LLM API list prices across providers, with a downloadable CSV ([November 2026 report](https://straitly.ai/reports/llm-prices-2026-11)). Prices sourced from each maker's public pricing page, with the source URL and check date on every row. For teams tracking inference cost over time.
+- [TokenCut](https://tokencut.mayleaf.dev) `vendor` - Interactive LLM API cost, prompt-caching, and tiered-routing calculator across Claude, GPT, Gemini, and DeepSeek with an open-source CLI (`mayleaf/tokencut`) and stateless remote MCP endpoint (`/api/mcp`).
 
 ### GreenOps & sustainability
 
