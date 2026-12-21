@@ -83,6 +83,7 @@ Model Context Protocol servers that expose cloud cost data and actions to AI ass
 - [77eggs](https://77eggs.com/agents) `vendor` - Hosted Streamable HTTP MCP server (OAuth 2.1 or personal access token) for modeling cloud, AI and SaaS costs and pricing before launch, computed over open pricing packs. Free tier. For founders and engineering leads.
 - [QuorumProof MCP Server](https://quorumproof.com/docs/) - Free, no-signup read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, `com.quorumproof/quorumproof-mcp`) providing deterministic AWS RDS (MySQL 8.0, PostgreSQL 14) and SQL Server 2016/2017 Extended Support surcharge calculators, 2026-2027 database EOL lookups, and invoice rounding tie-outs.
 - [CloudCut](https://cloudcut.mayleaf.dev) `vendor` - Hosted Streamable HTTP MCP server (`dev.mayleaf/cloudcut`) and browser auditor for AWS, GCP, and Vercel egress, Graviton, and R2 savings, with an open-source CLI (`mayleaf/cloudcut`).
+- [QueryTroll](https://github.com/redpeak-software/querytroll-action) `vendor` - Offline Snowflake and BigQuery SQL/dbt cost and silent-correctness linter (MIT CLI, GitHub Action, and local stdio MCP server; commercial Founding Team plans at [querytroll.com/pricing](https://querytroll.com/pricing)) for data and FinOps teams.
 
 ### AI cost agents & assistants
 
