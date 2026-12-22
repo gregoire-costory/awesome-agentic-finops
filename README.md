@@ -225,6 +225,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [Straitly LLM Price Index](https://straitly.ai/llm-inference-cost-statistics) `vendor` - Monthly snapshot of LLM API list prices across providers, with a downloadable CSV ([November 2026 report](https://straitly.ai/reports/llm-prices-2026-11)). Prices sourced from each maker's public pricing page, with the source URL and check date on every row. For teams tracking inference cost over time.
 - [LLM Cost](https://llmcost.tech) - Free LLM API price calculator and comparison, no sign-up: 107 models from 12 providers, each price linked to the provider's official pricing page. Prices are also published as an open JSON dataset ([prices.json](https://llmcost.tech/prices.json), CC BY 4.0).
 - [TokenCut](https://tokencut.mayleaf.dev) `vendor` - Interactive LLM API cost, prompt-caching, and tiered-routing calculator across Claude, GPT, Gemini, and DeepSeek with an open-source CLI (`mayleaf/tokencut`) and stateless remote MCP endpoint (`/api/mcp`).
+- [Kunavo LLM Cost Calculator](https://kunavo.com/tools/llm-cost-calculator) `vendor` - Compares provider list prices with Kunavo rates for the same GPT or Claude workload, including cache reads, cache writes and long-context tiers.
 
 ### GreenOps & sustainability
 
