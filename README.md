@@ -228,6 +228,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [TokenCut](https://tokencut.mayleaf.dev) `vendor` - Interactive LLM API cost, prompt-caching, and tiered-routing calculator across Claude, GPT, Gemini, and DeepSeek with an open-source CLI (`mayleaf/tokencut`) and stateless remote MCP endpoint (`/api/mcp`).
 - [MixAI model pricing](https://imixai.xyz/pricing) `vendor` - Lets developers compare input and output token prices for the same model across MixAI routing groups.
 - [Kunavo LLM Cost Calculator](https://kunavo.com/tools/llm-cost-calculator) `vendor` - Compares provider list prices with Kunavo rates for the same GPT or Claude workload, including cache reads, cache writes and long-context tiers.
+- [StartupPerks Free AI API Calculator](https://startupperks.co/tools/free-ai-api-calculator) `vendor` - Shows which free LLM API tiers cover a given number of requests and tokens, which limit stops each first, how long free credits last, and the monthly cost on 16 models. For developers choosing where to start before paying.
 
 ### GreenOps & sustainability
 
