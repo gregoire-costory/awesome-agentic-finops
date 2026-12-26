@@ -229,6 +229,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [MixAI model pricing](https://imixai.xyz/pricing) `vendor` - Lets developers compare input and output token prices for the same model across MixAI routing groups.
 - [Kunavo LLM Cost Calculator](https://kunavo.com/tools/llm-cost-calculator) `vendor` - Compares provider list prices with Kunavo rates for the same GPT or Claude workload, including cache reads, cache writes and long-context tiers.
 - [StartupPerks Free AI API Calculator](https://startupperks.co/tools/free-ai-api-calculator) `vendor` - Shows which free LLM API tiers cover a given number of requests and tokens, which limit stops each first, how long free credits last, and the monthly cost on 16 models. For developers choosing where to start before paying.
+- [DropRouter LLM API cost calculator](https://droprouter.com/llm-cost-calculator) `vendor` - Estimates what one input and output token total would cost on each text model at current DropRouter rates, assuming uncached requests, with a copyable estimate link. For developers choosing a model by cost.
 
 ### GreenOps & sustainability
 
