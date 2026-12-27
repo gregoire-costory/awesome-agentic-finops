@@ -171,6 +171,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [ssp-data/cloud-cost-analyzer](https://github.com/ssp-data/cloud-cost-analyzer) - Open framework for multi-cloud cost visibility.
 - [xudukongju/actburn](https://github.com/xudukongju/actburn) - MIT-licensed, zero-backend CLI and GitHub Action that audits GitHub Actions spend: attributes minutes to macOS/Windows runner multipliers, `actions/cache` misses, `fail-fast: false` matrix waste, and superseded AI-agent/bot PR runs. For engineering teams watching CI minute budgets.
 - [HiGrp/finopsradar-lite](https://github.com/HiGrp/finopsradar-lite) `vendor` - Read-only SQL checks for Databricks teams on Azure, AWS, or GCP, run against their own system tables. Covers jobs on all-purpose clusters, auto-termination and auto-stop settings, serving endpoints, pipelines, failed runs, and untagged spend. MIT-licensed.
+- [Maffiay/metricguard](https://github.com/Maffiay/metricguard) - MIT-licensed, zero-dependency offline static linter CLI and browser playground that catches 16 Prometheus, OpenTelemetry, Datadog, and AWS CloudWatch high-cardinality metric label traps before merge, estimates monthly series bill impact (including Prometheus `buckets + 2`), and emits copy-paste `--guardrails` YAML. For FinOps and SRE teams preventing observability bill spikes.
 
 ### AWS
 
