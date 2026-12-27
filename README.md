@@ -229,6 +229,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [MixAI model pricing](https://imixai.xyz/pricing) `vendor` - Lets developers compare input and output token prices for the same model across MixAI routing groups.
 - [Kunavo LLM Cost Calculator](https://kunavo.com/tools/llm-cost-calculator) `vendor` - Compares provider list prices with Kunavo rates for the same GPT or Claude workload, including cache reads, cache writes and long-context tiers.
 - [StartupPerks Free AI API Calculator](https://startupperks.co/tools/free-ai-api-calculator) `vendor` - Shows which free LLM API tiers cover a given number of requests and tokens, which limit stops each first, how long free credits last, and the monthly cost on 16 models. For developers choosing where to start before paying.
+- [2026-2027 LLM API & GPU Cost Calculator](https://maffiay.github.io/outbound-armor-b2b-domain-kyb-mcp/tools/llm-gpu-cost-calculator/) - Free, MIT-licensed, no-signup client-side calculator comparing monthly LLM API token bills (including prompt-cache hit rates) against self-hosted GPU instance break-even across 21 mainstream models. For engineering teams deciding between API calls and self-hosted GPUs.
 
 ### GreenOps & sustainability
 
