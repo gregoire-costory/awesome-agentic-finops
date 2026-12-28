@@ -229,6 +229,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [MixAI model pricing](https://imixai.xyz/pricing) `vendor` - Lets developers compare input and output token prices for the same model across MixAI routing groups.
 - [Kunavo LLM Cost Calculator](https://kunavo.com/tools/llm-cost-calculator) `vendor` - Compares provider list prices with Kunavo rates for the same GPT or Claude workload, including cache reads, cache writes and long-context tiers.
 - [StartupPerks Free AI API Calculator](https://startupperks.co/tools/free-ai-api-calculator) `vendor` - Shows which free LLM API tiers cover a given number of requests and tokens, which limit stops each first, how long free credits last, and the monthly cost on 16 models. For developers choosing where to start before paying.
+- [QuotaRail AI Spend Check](https://quotarail.ai/us/ai-spend-check/) `vendor` - Browser check of OpenAI and Anthropic daily cost CSV exports: month-to-date total, month-end forecast, and days with unusual spend by provider. Files stay in the browser tab. For teams tracking monthly AI API spend.
 
 ### GreenOps & sustainability
 
