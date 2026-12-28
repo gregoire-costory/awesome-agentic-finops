@@ -171,6 +171,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [ssp-data/cloud-cost-analyzer](https://github.com/ssp-data/cloud-cost-analyzer) - Open framework for multi-cloud cost visibility.
 - [xudukongju/actburn](https://github.com/xudukongju/actburn) - MIT-licensed, zero-backend CLI and GitHub Action that audits GitHub Actions spend: attributes minutes to macOS/Windows runner multipliers, `actions/cache` misses, `fail-fast: false` matrix waste, and superseded AI-agent/bot PR runs. For engineering teams watching CI minute budgets.
 - [HiGrp/finopsradar-lite](https://github.com/HiGrp/finopsradar-lite) `vendor` - Read-only SQL checks for Databricks teams on Azure, AWS, or GCP, run against their own system tables. Covers jobs on all-purpose clusters, auto-termination and auto-stop settings, serving endpoints, pipelines, failed runs, and untagged spend. MIT-licensed.
+- [kundan121/minutelint](https://github.com/kundan121/minutelint) - MIT-licensed linter for GitHub Actions workflows that finds settings which waste CI minutes, such as missing timeouts, no concurrency cancel and duplicate push and pull_request runs. Adds timeouts and concurrency with `fix`, and estimates past run minutes with `history`. For teams watching their Actions minutes.
 
 ### AWS
 
