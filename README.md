@@ -155,6 +155,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [infracost/infracost](https://github.com/infracost/infracost) - Cloud cost estimates for Terraform in CI and pull requests. The category leader for shift-left cost.
 - [cycloidio/terracost](https://github.com/cycloidio/terracost) - Terraform cost estimation library and CLI.
 - [terrateamio/openinfraquote](https://github.com/terrateamio/openinfraquote) - Cost estimates from Terraform plans and state files.
+- [xmpuspus/cloudwright](https://github.com/xmpuspus/cloudwright) - Estimates monthly cost by component and region from a proposed cloud architecture.
 - [TheCloudTheory/arm-estimator](https://github.com/TheCloudTheory/arm-estimator) - Azure cost estimates for ARM, Bicep, and Terraform.
 - [revant-io/cdk-cost-limit](https://github.com/revant-io/cdk-cost-limit) - Cost-aware, self-limiting AWS CDK constructs.
 - [rshade/finfocus](https://github.com/rshade/finfocus) - FinOps CLI for Pulumi: projected and actual spend, budgets.
