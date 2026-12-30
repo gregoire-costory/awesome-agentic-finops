@@ -242,6 +242,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [2026-2027 LLM API & GPU Cost Calculator](https://maffiay.github.io/outbound-armor-b2b-domain-kyb-mcp/tools/llm-gpu-cost-calculator/) - Free, MIT-licensed, no-signup client-side calculator comparing monthly LLM API token bills (including prompt-cache hit rates) against self-hosted GPU instance break-even across 21 mainstream models. For engineering teams deciding between API calls and self-hosted GPUs.
 - [QuotaRail AI Spend Check](https://quotarail.ai/us/ai-spend-check/) `vendor` - Browser check of OpenAI and Anthropic daily cost CSV exports: month-to-date total, month-end forecast, and days with unusual spend by provider. Files stay in the browser tab. For teams tracking monthly AI API spend.
 - [Trusty AI Token Cost Calculator](https://trustycalculator.com/business/ai-token-cost-calculator) - Estimate LLM API spend with separate rates for uncached input, cache reads, cache writes and output.
+- [true-compute/compute-price-index](https://github.com/true-compute/compute-price-index) - Daily CC-BY-4.0 CSV/JSON dataset and web index ([offers.ninja](https://offers.ninja/)) covering 227 VPS, cloud GPU, sandbox, and LLM API providers with renewal-adjusted TCO and prompt-cache calculators; for developers and FinOps teams comparing compute rates.
 
 ### GreenOps & sustainability
 
