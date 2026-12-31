@@ -90,6 +90,8 @@ Model Context Protocol servers that expose cloud cost data and actions to AI ass
 - [NGrey9/burnclamp](https://github.com/NGrey9/burnclamp) `vendor` - Offline AI agent and MCP FinOps circuit-breaker and `tools/list` context-bloat X-Ray with 32-model BigInt micro-USD accounting, 5-minute prompt-cache TTL miss detection, Luhn/MOD-97 DLP redaction, SHA-256 SQLite WAL audit ledger, and local stdio MCP server (MIT CLI, Docker image, and offline browser configurator; optional commercial Pro packs) for developers, agencies, and FinOps teams.
 - [motsell/vps-catalog-mcp](https://github.com/motsell/vps-catalog-mcp) `vendor` - Local MIT stdio MCP server (Go SDK v1.7.0) with one read-only tool (`find_vps_plans`) querying public MOTSELL `catalog.json` VPS prices in USD cents by CPU, RAM, disk, plan code, and term without an API key or location filter. For developers and engineering teams comparing VPS compute costs.
 
+- [gabhack/aws-finops-guard](https://github.com/gabhack/aws-finops-guard) `vendor` - Zero-dependency MIT Python 3.10+ read-only local stdio MCP server, CLI, GitHub Action, and VS Code/Cursor extension that audits AWS infrastructure snapshots (unattached/gp2 EBS volumes, idle NAT Gateways, missing S3/DynamoDB VPC endpoints, oversized non-prod RDS, unassociated EIPs) and LLM/Bedrock prompt waste; optional paid Pro license unlocks Terraform HCL remediation and SARIF 2.1.0 output. For engineering and FinOps teams running local or CI/CD cost gates.
+
 ### AI cost agents & assistants
 
 Agents and copilots that analyze and act on cloud cost. Includes the commercial leaders for completeness (tagged `vendor`).
