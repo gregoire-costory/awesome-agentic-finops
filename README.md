@@ -249,6 +249,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [Trusty AI Token Cost Calculator](https://trustycalculator.com/business/ai-token-cost-calculator) - Estimate LLM API spend with separate rates for uncached input, cache reads, cache writes and output.
 - [true-compute/compute-price-index](https://github.com/true-compute/compute-price-index) - Daily CC-BY-4.0 CSV/JSON dataset and web index ([offers.ninja](https://offers.ninja/)) covering 227 VPS, cloud GPU, sandbox, and LLM API providers with renewal-adjusted TCO and prompt-cache calculators; for developers and FinOps teams comparing compute rates.
 - [aquawoodx/llm-reconcile](https://github.com/aquawoodx/llm-reconcile) `vendor` - MIT-licensed, offline Python CLI that compares LLM usage logs with the provider's invoice by day and model, and lists possible causes of differences such as missing usage, duplicate rows, cached tokens and time zones. For teams checking their LLM API bills.
+- [Hosting costs beyond the smallest plan](https://usebeep.dev/data/hosting-costs) `vendor` - CC BY 4.0 CSV and JSON dataset of 132 prices and rules for traffic, seats, static outbound IPs, disk, and app and database sizes on app hosting platforms and VPS providers, with the source page and date read on every row. For developers and FinOps teams comparing application hosting costs.
 
 ### GreenOps & sustainability
 
