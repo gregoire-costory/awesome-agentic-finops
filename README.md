@@ -223,6 +223,7 @@ Emerging. There is not yet a credible, neutral public benchmark for FinOps assis
 - [vantage-sh/ec2instances.info](https://github.com/vantage-sh/ec2instances.info) - EC2 and related instance pricing comparison.
 - [doitintl/gcpinstances.info](https://github.com/doitintl/gcpinstances.info) - GCP instance pricing comparison.
 - [bytebase/dbcost](https://github.com/bytebase/dbcost) - Cloud database pricing comparison.
+- [Azure SQL Database Pricing Calculator](https://lingamsuyambu.github.io/azure-sql-pricing-calculator/) - Free calculator that compares General Purpose, serverless, Business Critical, Hyperscale and DTU tiers for one database, shows how many active hours a day serverless stays cheaper, and ranks 44 regions by price. For teams choosing an Azure SQL tier or region.
 - [TUM-DIS/cloudspecs](https://github.com/TUM-DIS/cloudspecs) - Browser explorer for EC2 instances powered by DuckDB-WASM.
 - [AI Spend Doctor](https://aispenddoctor.com) `vendor` - Browser check of Claude and OpenAI API usage or cost CSV exports: daily spend spikes, prompt cache and batch share, and what older Claude model spend would cost at current list prices. Runs locally, the file is not uploaded. For teams reviewing their AI API bill.
 - [ishboogoo/tokentank](https://github.com/ishboogoo/tokentank) - Windows desktop widget that reads AI API spend and credit balances from Anthropic, OpenAI, xAI, OpenRouter and other providers' billing APIs, with budgets, spend-spike alerts and credit-expiry warnings; for developers paying for AI APIs.
